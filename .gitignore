@@ -1,0 +1,21 @@
+# Environment
+.venv/
+venv/
+setup_env.log
+
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Papers: copyrighted and large; references.bib / README.md are tracked
+literature/*.pdf
+03_ot_wasserstein/papers/
+
+# Old versions, zips, broken environment
+_archive/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store

@@ -1,0 +1,31 @@
+{
+  "seed": 42,
+  "gaussians_radius": 4.0,
+  "gaussians_std": 0.5,
+  "moons_noise": 0.05,
+  "hidden_dim": 256,
+  "n_hidden_layers": 3,
+  "batch_size": 1024,
+  "n_iters": 20000,
+  "lr": 0.001,
+  "lr_min": 1e-05,
+  "print_every": 2000,
+  "n_eval": 10000,
+  "n_trajectories": 64,
+  "rk4_steps": 100,
+  "ablation_steps": [
+    1,
+    2,
+    5,
+    10,
+    20,
+    50,
+    100
+  ],
+  "ref_steps": 1000,
+  "field_times": [
+    0.0,
+    0.5,
+    1.0
+  ]
+}

@@ -1,0 +1,8 @@
+# Install the CPU-only PyTorch wheel first (much smaller download):
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+torch>=2.2
+numpy>=1.26
+matplotlib>=3.8
+tqdm>=4.66
+jupyterlab>=4.0
+ipykernel>=6.29
